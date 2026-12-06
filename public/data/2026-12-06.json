@@ -7,7 +7,13 @@
       "title": "대학생 AI 공동구독 지원",
       "summary": "교육부가 2027년 3월을 목표로 참여 대학 학생의 생성형 AI 구독을 지원하는 사업을 준비해요.",
       "reader": "jieun",
-      "source_url": "https://nabo.go.kr/board/file/down.do?fid=33319661#page=62"
+      "source_url": "https://nabo.go.kr/board/file/down.do?fid=33319661#page=62",
+      "media": {
+        "type": "pdf",
+        "url": "https://nabo.go.kr/board/file/down.do?fid=33319661",
+        "page": 62,
+        "credit": "국회예산정책처, 2027년도 예산안 위원회별 분석 62쪽"
+      }
     },
     {
       "id": "2026-12-06-02",
@@ -15,7 +21,13 @@
       "title": "두 바퀴 로봇의 산길 자율주행",
       "summary": "연구팀이 돌과 나무뿌리가 있는 산길에서 두 바퀴 로봇의 자율주행을 시연했어요.",
       "reader": "jieun",
-      "source_url": "https://pages.rai-inst.com/autonomous-trail-racing/"
+      "source_url": "https://pages.rai-inst.com/autonomous-trail-racing/",
+      "media": {
+        "type": "video",
+        "src": "https://pages.rai-inst.com/autonomous-trail-racing/assets/rung/percep.mp4?v=3",
+        "poster": "https://pages.rai-inst.com/autonomous-trail-racing/assets/rung/percep.webp?v=3",
+        "credit": "영상: RAI Institute, Autonomous Trail Racing (원저작자 서버에서 재생)"
+      }
     },
     {
       "id": "2026-12-06-03",
