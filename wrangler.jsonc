@@ -1,0 +1,6 @@
+{
+  // 정적 사이트(Workers static assets). 2단계 집계는 functions/ 를 Worker main 으로 옮겨 붙임.
+  "name": "ai-news",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
