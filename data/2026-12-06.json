@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-12-06-01",
+      "section": "국내 · 생활",
+      "title": "대학생 AI 공동구독 지원",
+      "summary": "교육부가 2027년 3월을 목표로 참여 대학 학생의 생성형 AI 구독을 지원하는 사업을 준비해요.",
+      "reader": "jieun",
+      "source_url": "https://nabo.go.kr/board/file/down.do?fid=33319661#page=62"
+    },
+    {
+      "id": "2026-12-06-02",
+      "section": "국외 · 기술",
+      "title": "두 바퀴 로봇의 산길 자율주행",
+      "summary": "연구팀이 돌과 나무뿌리가 있는 산길에서 두 바퀴 로봇의 자율주행을 시연했어요.",
+      "reader": "jieun",
+      "source_url": "https://pages.rai-inst.com/autonomous-trail-racing/"
+    },
+    {
+      "id": "2026-12-06-03",
+      "section": "국외 · 서비스",
+      "title": "유튜브 음악 구독 수익 배분 변경",
+      "summary": "유튜브가 완전히 AI로 만든 곡을 음악 구독 수익 배분 대상에서 제외하기 시작했어요.",
+      "reader": "jieun",
+      "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우당탕 AI 뉴스</title>
+<meta name="description" content="어려운 AI 소식을 쉽게, 매일 세 가지.">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="/" class="brand">우당탕 <b>AI 뉴스</b></a>
+  <input id="q" type="search" placeholder="지난 뉴스 검색" aria-label="뉴스 검색">
+</header>
+
+<main id="app">
+  <section id="today"></section>
+  <section id="popular" hidden><h2>이번 주 많이 본 뉴스</h2><ol></ol></section>
+  <section id="archive"><h2>지난 뉴스</h2><div class="filters">
+    <button data-f="all" class="on">전체</button><button data-f="국내">국내</button><button data-f="국외">국외</button>
+  </div><ul></ul></section>
+  <section id="detail" hidden></section>
+</main>
+
+<footer>※ 각 AI 회사와 무관한 개인 프로젝트입니다. 등장 캐릭터는 연출용입니다. 원문은 각 기사 링크에서 확인하세요.</footer>
+<script src="/assets/app.js" type="module"></script>
+</body>
+</html>
