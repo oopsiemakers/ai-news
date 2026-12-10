@@ -1,0 +1,22 @@
+name: Validate AI News Data
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "public/data/**"
+      - "scripts/validate-data.mjs"
+  pull_request:
+    paths:
+      - "public/data/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate news JSON schema, URLs, index sync, and PII rules
+        run: node scripts/validate-data.mjs --data-dir ./public/data
