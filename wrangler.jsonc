@@ -1,6 +1,8 @@
 {
-  // 정적 사이트(Workers static assets). 2단계 집계는 functions/ 를 Worker main 으로 옮겨 붙임.
+  // 2단계: Worker main + 정적 자산 + D1(daily_stat). 숫자만 저장: IP·쿠키·로그인 없음.
   "name": "ai-news",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "ai-news-db", "database_id": "91623cf3-fb01-427c-9520-8b9fa3e9cda9" }]
 }
